@@ -1,0 +1,19 @@
+<chat>
+  <category name="Greetings">
+    <item>Hello</item>
+    <item>How are you?</item>
+    <item>I am fine</item>
+    <item>Goodbye</item>
+  </category>
+  <category name="Questions">
+    <item>Where are we?</item>
+    <item>What are you doing?</item>
+    <item>Do you want to play?</item>
+  </category>
+  <category name="Replies">
+    <item>Yes</item>
+    <item>No</item>
+    <item>Maybe</item>
+    <item>Thanks</item>
+  </category>
+</chat>

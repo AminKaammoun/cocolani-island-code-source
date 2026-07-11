@@ -1,0 +1,19 @@
+<chat>
+  <category name="تحية">
+    <item>مرحبا</item>
+    <item>كيف حالك؟</item>
+    <item>أنا بخير</item>
+    <item>إلى اللقاء</item>
+  </category>
+  <category name="أسئلة">
+    <item>أين نحن؟</item>
+    <item>ماذا تفعل؟</item>
+    <item>هل تريد اللعب؟</item>
+  </category>
+  <category name="ردود">
+    <item>نعم</item>
+    <item>لا</item>
+    <item>ربما</item>
+    <item>شكرًا</item>
+  </category>
+</chat>

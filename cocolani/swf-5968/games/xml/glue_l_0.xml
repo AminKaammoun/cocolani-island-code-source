@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lang>
+	<instructionsTitle>Instructions</instructionsTitle>
+	<instructionsText>To mix the concoctions into the mixing bowl and create something of a sort, hover your mouse over the ingredient to see what that ingredient is, and then click on each ingredient in turn to mix them together in order. Once you are done, click on the bowl to see the result.</instructionsText>
+
+	<ingredients>
+		<ingredient>Yeknom Tears</ingredient>
+		<ingredient>Turtle Droppings</ingredient>
+		<ingredient>Spring Water</ingredient>
+		<ingredient>Volcanic Ash</ingredient>
+		<ingredient>Jellyfish Jello</ingredient>
+		<ingredient>Swamp Goo</ingredient>
+	</ingredients>
+
+	<winPhrase1>You successfully made</winPhrase1>
+	<winPhrase2>SUPER HUHU GLUE!</winPhrase2>
+</lang>

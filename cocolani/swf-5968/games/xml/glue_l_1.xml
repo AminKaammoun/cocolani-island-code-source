@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<lang>
+  <instructionsTitle>تعليمات</instructionsTitle>
+<instructionsText>لمزج المكونات معًا بإناء الخلط للحصول على شكل بعينه، حرِّك الماوس على العنصر المُراد لتتعرف عليه، ثم انقر على كل عنصر بدوره لخلط جميع العناصر معًا بالترتيب. ما أن تنتهي من ذلك، انقر على الإناء لتتعرف على النتيجة</instructionsText>
+<ingredients>
+  <ingredient>دموع يكنوم</ingredient>
+  <ingredient>مخلفات السلحفاة</ingredient>
+  <ingredient>مياه الينابيع</ingredient>
+  <ingredient>الرماد البركاني</ingredient>
+  <ingredient>جيلي قنديل البحر</ingredient>
+  <ingredient>لزوجة المستنقع</ingredient>
+</ingredients>
+
+  <winPhrase1>نجحت في صُنع</winPhrase1>
+  <winPhrase2>غراء "هوهو" الممتاز</winPhrase2>
+ </lang>

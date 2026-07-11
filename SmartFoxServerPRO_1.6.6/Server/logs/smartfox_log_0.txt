@@ -1,0 +1,19 @@
+2026/07/11 18:09:10.045 - [ INFO ] [id: 10] (SmartFoxServer.bootH2Engine): Starting h2 engine...
+2026/07/11 18:09:10.540 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ cocolani ] created, for zone:cocolani
+2026/07/11 18:09:10.733 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ gameManager ] created, for zone:cocolani
+2026/07/11 18:09:10.793 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ main ] created, for zone:cocolani
+2026/07/11 18:09:10.841 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ admin ] created, for zone:cocolani
+2026/07/11 18:09:10.890 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ home ] created, for zone:cocolani
+2026/07/11 18:09:10.896 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ nav ] created, for zone:cocolani
+2026/07/11 18:09:10.946 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ puzzle_handler ] created, for zone:cocolani
+2026/07/11 18:09:10.972 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ jungle_temple ] created, for zone:cocolani
+2026/07/11 18:09:11.003 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ battleGame1 ] created, for zone:cocolani
+2026/07/11 18:09:11.033 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ gamesRoom ] created, for zone:cocolani
+2026/07/11 18:09:11.060 - [ INFO ] [id: 10] (ExtensionHandler.createExtension): Zone Extension [ raceController ] created, for zone:cocolani
+2026/07/11 18:09:11.067 - [ INFO ] [id: 10] (SmartFoxServer.setupTaskScheduler): [TaskScheduler] ... started ::
+2026/07/11 18:09:11.067 - [ INFO ] [id: 10] (SmartFoxServer.run): [BlueBoxHandler]... started :: 
+2026/07/11 18:09:11.067 - [ INFO ] [id: 10] (SmartFoxServer.run): [EventWriter] ..... started :: 1 thread(s)
+2026/07/11 18:09:11.067 - [ INFO ] [id: 10] (SmartFoxServer.run): [SystemHandler] ... started :: 1 thread(s)
+2026/07/11 18:09:11.068 - [ INFO ] [id: 10] (SmartFoxServer.run): [ExtensionHandler]. started :: 1 thread(s)
+2026/07/11 18:09:11.068 - [ INFO ] [id: 10] (SmartFoxServer.run): [DeadChannelsPolicy: strict]
+2026/07/11 18:09:11.068 - [ INFO ] [id: 10] (SmartFoxServer.run): Server is up and running!

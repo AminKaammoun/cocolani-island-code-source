@@ -1,0 +1,22 @@
+<Conversation auto="true" characterName="حرس القصر">
+	<Question auto="false" txt="" id="1">
+		<reply ans = "2">مرحبًا! من أنت؟</reply>
+	</Question>
+	
+	<Question txt = "توقف الآن. إنني حارس القصر، ولن يمكنك العبور دون إذني." id = "2">
+		<reply ans = "3">قصر من تحرس؟</reply>
+	</Question>
+	
+
+	<Question txt = "ستتعرض لمشاكل كثيرة، إذا لم تغادر الآن." id ="3">
+		<reply ans = "4">حسنًا، سأنصرف.</reply>
+		<reply ans = "5">من فضلك، هل لك أن تخبرني عن المكان الذي تقوم بحمايته؟</reply>
+	</Question>
+	<Question txt = "وهل ستوقف مضايقتك لي إذا أخبرتك؟" id = "5">
+		<reply ans = "6">بالتأكيد</reply>
+		<reply ans = "4">لا</reply>
+	</Question>
+	<Response id = "6" ans ="4">حسنًا، إنني أحرس قصر القائد، وعندما ينتهي البناء، سيكون القصر الفخم موضع فخر قبيلة "هوهولوا".</Response>
+	<Response id = "4" close = "true"></Response>
+	
+</Conversation>	

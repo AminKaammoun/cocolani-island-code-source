@@ -1,0 +1,22 @@
+<Conversation auto="true" characterName="Palace Guard">
+	<Question auto="false" txt="" id="1">
+		<reply ans = "2">Hi! Who are you?</reply>
+	</Question>
+	
+	<Question txt = "Stop right there. I am the mighty palace guard and you will not pass me." id = "2">
+		<reply ans = "3">Who's palace are you guarding?</reply>
+	</Question>
+	
+
+	<Question txt = "You will be in a whole lot of trouble if you don't leave now!" id ="3">
+		<reply ans = "4"> Okay, I'm leaving.</reply>
+		<reply ans = "5">Please! Can't you tell me what you're protecting?</reply>
+	</Question>
+	<Question txt = "Will you stop bothering me if I tell you?" id = "5">
+		<reply ans = "6">Sure</reply>
+		<reply ans = "4">No!</reply>
+	</Question>
+	<Response id = "6" ans ="4">Okay. I'm guarding the chief's palace. When construction is complete, the magnificent chief palace will be the pride of Huhuloa tribe.</Response>
+	<Response id = "4" close = "true"></Response>
+	
+</Conversation>	
